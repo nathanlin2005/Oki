@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>沖繩 6 天 5 夜自駕家族小旅行｜2027/06/24–06/29</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #FFFCF6;
+      --bg-soft: #FFF7E8;
+      --ink: #3E3A39;
+      --coral: #F2A497;
+      --yamabuki: #F6D27A;
+      --mizuiro: #A8D3E6;
+      --wakatake: #B9DAA5;
+      --border: 3px solid #3E3A39;
+      --shadow: 4px 4px 0 #3E3A39;
+      --shadow-sm: 2px 2px 0 #3E3A39;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Huninn", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      padding-bottom: 64px;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+
+    button {
+      font-family: inherit;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    /* Sticky Top Nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-paper);
+      border-bottom: var(--border);
+      padding: 10px 12px;
+    }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      background-color: var(--yamabuki);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      padding: 5px 12px;
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 5px 11px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-paper);
+      white-space: nowrap;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      background-color: var(--mizuiro);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .nav-link.highlight {
+      background-color: var(--coral);
+    }
+
+    .motion-btn {
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--wakatake);
+      white-space: nowrap;
+    }
+
+    /* Container */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    /* Picture-book Card */
+    .pb-card {
+      background-color: var(--bg-paper);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 20px 18px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.45rem;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .title-pill {
+      display: inline-block;
+      padding: 4px 14px;
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-sm);
+      font-size: 1.2rem;
+    }
+
+    .bg-coral { background-color: var(--coral); }
+    .bg-yellow { background-color: var(--yamabuki); }
+    .bg-blue { background-color: var(--mizuiro); }
+    .bg-green { background-color: var(--wakatake); }
+    .bg-soft { background-color: var(--bg-soft); }
+
+    /* Hero */
+    .hero-card {
+      background-color: var(--bg-soft);
+      text-align: center;
+      padding: 22px 16px;
+    }
+
+    .hero-badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 12px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      background-color: var(--bg-paper);
+    }
+
+    .hero-title {
+      font-size: 1.85rem;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .hero-svg-wrap {
+      max-width: 680px;
+      margin: 0 auto 18px;
+      background-color: var(--mizuiro);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      padding: 8px 8px 0;
+    }
+
+    .hero-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Countdown */
+    .countdown-box {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--bg-paper);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cd-label {
+      width: 100%;
+      font-size: 0.9rem;
+      margin-bottom: 2px;
+    }
+
+    .cd-unit {
+      min-width: 64px;
+      background-color: var(--yamabuki);
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 6px 8px;
+      text-align: center;
+    }
+
+    .cd-num {
+      display: block;
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .cd-txt {
+      font-size: 0.78rem;
+    }
+
+    /* Flight & Car Grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 720px) {
+      .two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+      .hero-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    .flight-leg {
+      background-color: var(--bg-soft);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+
+    .flight-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .airport-code {
+      font-size: 1.35rem;
+    }
+
+    .flight-time {
+      font-size: 1.1rem;
+    }
+
+    .flight-arrow {
+      flex: 1;
+      text-align: center;
+      border-bottom: 3px dashed var(--ink);
+      margin: 0 8px;
+      padding-bottom: 2px;
+      font-size: 0.82rem;
+    }
+
+    /* Day Tabs */
+    .day-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .day-tabs {
+        grid-template-columns: repeat(6, 1fr);
+      }
+    }
+
+    .day-tab {
+      background-color: var(--bg-paper);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      padding: 8px 6px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .day-tab.active {
+      background-color: var(--yamabuki);
+      transform: translateY(-2px);
+    }
+
+    .day-tab .d-num {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .day-tab .d-date {
+      display: block;
+      font-size: 0.78rem;
+    }
+
+    /* Timeline */
+    .day-summary-bar {
+      background-color: var(--mizuiro);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 8px;
+      top: 10px;
+      bottom: 10px;
+      width: 3px;
+      background-color: var(--ink);
+    }
+
+    .tl-item {
+      position: relative;
+      background-color: var(--bg-paper);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -23px;
+      top: 18px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--yamabuki);
+      border: 3px solid var(--ink);
+    }
+
+    .tl-item.must-go {
+      background-color: var(--bg-soft);
+    }
+
+    .tl-item.must-go::before {
+      background-color: var(--coral);
+    }
+
+    .tl-item.pitstop {
+      background-color: #F2F9EC;
+    }
+
+    .tl-item.pitstop::before {
+      background-color: var(--wakatake);
+    }
+
+    .tl-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .tl-time {
+      background-color: var(--ink);
+      color: var(--bg-paper);
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 9px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .tag-must { background-color: var(--coral); }
+    .tag-drive { background-color: var(--mizuiro); }
+    .tag-highway { background-color: var(--yamabuki); }
+    .tag-walk { background-color: var(--wakatake); }
+    .tag-flight { background-color: var(--coral); }
+    .tag-stop { background-color: var(--wakatake); }
+
+    .tl-title {
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+    }
+
+    .tl-meta {
+      font-size: 0.86rem;
+      margin-top: 4px;
+    }
+
+    /* Attractions Guide (行程介紹) */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-btn {
+      padding: 6px 14px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-paper);
+      font-size: 0.9rem;
+    }
+
+    .filter-btn.active {
+      background-color: var(--coral);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .spots-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .spots-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .spots-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .spot-card {
+      border: var(--border);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-paper);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .spot-img-wrap {
+      width: 100%;
+      height: 175px;
+      border-bottom: var(--border);
+      background-color: var(--mizuiro);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .spot-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .spot-day-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background-color: var(--yamabuki);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 2px 9px;
+      font-size: 0.78rem;
+    }
+
+    .spot-body {
+      padding: 12px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .spot-name {
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .spot-desc {
+      font-size: 0.88rem;
+      flex: 1;
+    }
+
+    .spot-info {
+      font-size: 0.8rem;
+      background-color: var(--bg-soft);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 6px 10px;
+      margin-top: 4px;
+    }
+
+    /* Hotel & Budget */
+    .hotel-card {
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-soft);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bed-badge {
+      display: inline-block;
+      background-color: var(--wakatake);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 2px 10px;
+      font-size: 0.82rem;
+    }
+
+    .budget-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .budget-toggle {
+      display: inline-flex;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      background-color: var(--bg-paper);
+    }
+
+    .budget-toggle button {
+      border: none;
+      background: transparent;
+      padding: 6px 14px;
+      font-size: 0.88rem;
+    }
+
+    .budget-toggle button.active {
+      background-color: var(--yamabuki);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 520px;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 2px solid var(--ink);
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--mizuiro);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+      background-color: var(--yamabuki);
+      font-size: 1rem;
+    }
+
+    /* Checklists */
+    .checklist-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .cl-tab {
+      padding: 7px 14px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-paper);
+      font-size: 0.92rem;
+    }
+
+    .cl-tab.active {
+      background-color: var(--wakatake);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .progress-bar-outer {
+      width: 100%;
+      height: 18px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-soft);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .progress-bar-inner {
+      height: 100%;
+      background-color: var(--wakatake);
+      border-right: 2.5px solid var(--ink);
+      transition: width 0.25s ease;
+    }
+
+    .cl-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .cl-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      background-color: var(--bg-paper);
+    }
+
+    .cl-item.done {
+      background-color: #EEF7E8;
+      opacity: 0.85;
+    }
+
+    .cl-item.done label {
+      text-decoration: line-through;
+    }
+
+    .cl-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--ink);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .cl-item label {
+      flex: 1;
+      cursor: pointer;
+      font-size: 0.94rem;
+    }
+
+    .cl-del {
+      border: 2px solid var(--ink);
+      background-color: var(--coral);
+      border-radius: 8px;
+      padding: 2px 8px;
+      font-size: 0.78rem;
+    }
+
+    .cl-add-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cl-add-row input {
+      flex: 1;
+      min-width: 180px;
+      padding: 8px 12px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      font-family: inherit;
+      font-size: 0.92rem;
+      background-color: var(--bg-paper);
+    }
+
+    .cl-add-row button {
+      padding: 8px 16px;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--yamabuki);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes swimGentle {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(8px) translateY(-4px); }
+    }
+
+    @keyframes carDrive {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+
+    @keyframes bouncePop {
+      0% { transform: scale(0.95); opacity: 0.4; }
+      60% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .anim-float {
+      animation: floatSlow 3.6s ease-in-out infinite;
+    }
+
+    .anim-swim {
+      animation: swimGentle 4.2s ease-in-out infinite;
+    }
+
+    .anim-car {
+      animation: carDrive 1.6s ease-in-out infinite;
+    }
+
+    .bounce-in {
+      animation: bouncePop 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    /* Reduced Motion Support (OS & Manual Toggle) */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .anim-float, .anim-swim, .anim-car, .bounce-in {
+        animation: none !important;
+      }
+      * {
+        transition: none !important;
+      }
+    }
+
+    body.reduce-motion .anim-float,
+    body.reduce-motion .anim-swim,
+    body.reduce-motion .anim-car,
+    body.reduce-motion .bounce-in {
+      animation: none !important;
+    }
+    body.reduce-motion * {
+      transition: none !important;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 0.85rem;
+      padding: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">🌺 沖繩家族自駕</a>
+      <nav class="nav-links" aria-label="主導覽列">
+        <a href="#flight-car" class="nav-link">航班租車</a>
+        <a href="#itinerary" class="nav-link">每日行程</a>
+        <a href="#spots" class="nav-link highlight">行程介紹</a>
+        <a href="#stay-budget" class="nav-link">住宿預算</a>
+        <a href="#checklists" class="nav-link">行前清單</a>
+      </nav>
+      <button type="button" id="motionToggle" class="motion-btn" aria-pressed="false">動態：開啟</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section id="hero" class="pb-card hero-card">
+      <div class="hero-badges">
+        <span class="badge bg-yellow">📅 2027/06/24 (四) ～ 06/29 (二)</span>
+        <span class="badge bg-coral">👨‍👩‍👧‍👦 4人家族自駕・6天5夜</span>
+        <span class="badge bg-green">💰 預算 NT$28,982 / 人（含機酒車食票）</span>
+      </div>
+      <h1 class="hero-title">沖繩 6 天 5 夜・繪本風家族自駕旅</h1>
+      <p class="hero-subtitle">不趕路、順向南→中北→南環線，大於 30 分鐘車程皆穿插休息站小點，雙床寬 ≥150cm 安心睡！</p>
+
+      <!-- Custom Okinawa SVG Illustration -->
+      <div class="hero-svg-wrap" aria-label="沖繩手繪插圖：古宇利大橋、鯨鯊、風獅爺、扶桑花與家庭休旅車">
+        <svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img">
+          <!-- Sky & Clouds -->
+          <rect width="720" height="290" fill="#A8D3E6" />
+          <g class="anim-float">
+            <path d="M75 68 C75 54 96 46 110 56 C120 42 146 46 150 62 C164 62 170 78 158 84 L82 84 C70 84 66 72 75 68 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M515 56 C515 44 532 38 545 46 C555 34 578 38 582 52 C594 52 598 66 588 72 L522 72 C510 72 508 60 515 56 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+          <!-- Sun -->
+          <circle cx="645" cy="56" r="28" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+
+          <!-- Kouri Island & Kouri Bridge -->
+          <path d="M22 185 Q95 130 190 185 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+          <path d="M165 182 Q360 156 565 182" fill="none" stroke="#FFFCF6" stroke-width="8" stroke-linecap="round"/>
+          <path d="M165 182 Q360 156 565 182" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+          <line x1="230" y1="174" x2="230" y2="195" stroke="#3E3A39" stroke-width="3"/>
+          <line x1="300" y1="168" x2="300" y2="195" stroke="#3E3A39" stroke-width="3"/>
+          <line x1="370" y1="166" x2="370" y2="195" stroke="#3E3A39" stroke-width="3"/>
+          <line x1="440" y1="169" x2="440" y2="195" stroke="#3E3A39" stroke-width="3"/>
+          <line x1="510" y1="175" x2="510" y2="195" stroke="#3E3A39" stroke-width="3"/>
+
+          <!-- Ocean Wave Line -->
+          <path d="M0 198 Q45 190 90 198 T180 198 T270 198 T360 198 T450 198 T540 198 T630 198 T720 198 L720 242 L0 242 Z" fill="#89C4DE" stroke="#3E3A39" stroke-width="2.5"/>
+
+          <!-- Whale Shark in Ocean (Right-Center, clearly visible!) -->
+          <g class="anim-swim">
+            <path d="M442 216 C468 200 512 202 536 214 L558 202 L550 218 L560 231 L536 222 C512 231 468 231 442 216 Z" fill="#5D92B1" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="460" cy="214" r="3" fill="#FFFCF6"/>
+            <circle cx="480" cy="212" r="2.2" fill="#FFFCF6"/>
+            <circle cx="494" cy="217" r="2.2" fill="#FFFCF6"/>
+            <circle cx="508" cy="211" r="2.2" fill="#FFFCF6"/>
+            <circle cx="520" cy="218" r="2.2" fill="#FFFCF6"/>
+          </g>
+
+          <!-- Coastal Road -->
+          <rect x="0" y="242" width="720" height="48" fill="#FFF7E8" stroke="#3E3A39" stroke-width="3"/>
+          <line x1="20" y1="266" x2="700" y2="266" stroke="#3E3A39" stroke-width="3" stroke-dasharray="18 14"/>
+
+          <!-- Toyota Voxy / Noah Family Van -->
+          <g class="anim-car">
+            <path d="M295 244 L295 210 Q295 196 312 196 L385 196 Q400 196 410 212 L422 222 Q428 225 428 234 L428 244 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="308" y="204" width="26" height="17" rx="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
+            <rect x="340" y="204" width="28" height="17" rx="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
+            <path d="M374 204 L394 204 L404 221 L374 221 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="325" cy="246" r="13" fill="#3E3A39"/>
+            <circle cx="325" cy="246" r="5" fill="#F6D27A"/>
+            <circle cx="400" cy="246" r="13" fill="#3E3A39"/>
+            <circle cx="400" cy="246" r="5" fill="#F6D27A"/>
+            <rect x="292" y="230" width="8" height="7" rx="2" fill="#F2A497" stroke="#3E3A39" stroke-width="2"/>
+          </g>
+
+          <!-- Cute Shisa (Left) -->
+          <g class="anim-float">
+            <rect x="64" y="198" width="54" height="46" rx="16" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+            <circle cx="72" cy="196" r="9" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+            <circle cx="110" cy="196" r="9" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+            <circle cx="80" cy="214" r="4.5" fill="#3E3A39"/>
+            <circle cx="102" cy="214" r="4.5" fill="#3E3A39"/>
+            <ellipse cx="91" cy="227" rx="12" ry="7" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
+            <circle cx="91" cy="222" r="3.5" fill="#3E3A39"/>
+          </g>
+
+          <!-- Hibiscus & Palm (Right) -->
+          <g>
+            <path d="M628 242 Q634 185 654 148" fill="none" stroke="#3E3A39" stroke-width="6" stroke-linecap="round"/>
+            <path d="M654 148 Q622 130 604 148 Q630 152 654 148 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
+            <path d="M654 148 Q675 122 700 138 Q674 148 654 148 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
+            <path d="M654 148 Q690 152 704 174 Q676 164 654 148 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
+            <!-- Hibiscus flower -->
+            <g class="anim-float">
+              <circle cx="585" cy="220" r="10" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+              <circle cx="603" cy="220" r="10" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+              <circle cx="594" cy="208" r="10" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+              <circle cx="588" cy="232" r="10" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+              <circle cx="600" cy="232" r="10" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+              <circle cx="594" cy="221" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Departure Countdown -->
+      <div class="countdown-box" aria-live="polite">
+        <div class="cd-label">✈️ 距離 2027/06/24 13:30 桃園出發還有</div>
+        <div class="cd-unit"><span class="cd-num" id="cdDays">--</span><span class="cd-txt">天</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdHours">--</span><span class="cd-txt">時</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdMins">--</span><span class="cd-txt">分</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdSecs">--</span><span class="cd-txt">秒</span></div>
+      </div>
+    </section>
+
+    <!-- Flight & Car Card -->
+    <section id="flight-car" class="two-col">
+      <article class="pb-card">
+        <h2 class="section-title"><span class="title-pill bg-coral">✈️ 航班資訊</span></h2>
+        <div class="flight-leg">
+          <div><strong>去程｜2027/06/24 (四)</strong>・AirAsia 亞洲航空直飛</div>
+          <div class="flight-row">
+            <div><strong class="airport-code">TPE</strong><br><span class="flight-time">13:30</span></div>
+            <div class="flight-arrow">直飛 2h25m</div>
+            <div style="text-align:right"><strong class="airport-code">OKA</strong><br><span class="flight-time">15:55</span></div>
+          </div>
+        </div>
+        <div class="flight-leg">
+          <div><strong>回程｜2027/06/29 (二)</strong>・AirAsia 亞洲航空直飛</div>
+          <div class="flight-row">
+            <div><strong class="airport-code">OKA</strong><br><span class="flight-time">16:55</span></div>
+            <div class="flight-arrow">直飛 1h35m</div>
+            <div style="text-align:right"><strong class="airport-code">TPE</strong><br><span class="flight-time">17:30</span></div>
+          </div>
+        </div>
+        <p style="font-size:0.9rem;">✅ 票價 <strong>NT$8,474 / 人</strong>（4人合計 NT$33,895），已含託運行李及選位。</p>
+      </article>
+
+      <article class="pb-card">
+        <h2 class="section-title"><span class="title-pill bg-blue">🚐 租車與油資</span></h2>
+        <ul style="padding-left:18px; display:flex; flex-direction:column; gap:8px; font-size:0.95rem;">
+          <li><strong>預訂車型</strong>：Toyota Voxy / Noah（7–8人座 MPV），4人＋4件行李寬敞好放。</li>
+          <li><strong>租車費用</strong>：綜合約 <strong>NT$15,000</strong>（6天5夜，每人分攤約 <strong>NT$3,750</strong>）。</li>
+          <li><strong>油資估算</strong>：沖繩 Regular 汽油約 <strong>179 JPY/L</strong>，全趟約 300 km、實測約 12 km/L → 約 <strong>¥4,475（NT$917）</strong>，每人約 NT$229。</li>
+          <li><strong>高速公路</strong>：沖繩南 IC ↔ 許田 IC 來回兩趟，建議加租 <strong>ETC 卡</strong>（現金 ¥4,520／ETC 優惠 ¥2,920）。</li>
+          <li><strong>還車提醒</strong>：Day 6 預計 <strong>14:00–14:30</strong> 前加滿油還車，預留充裕國際線報到時間。</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Daily Itinerary -->
+    <section id="itinerary" class="pb-card">
+      <h2 class="section-title"><span class="title-pill bg-yellow">🗓️ 每日自駕行程</span></h2>
+      <div class="day-tabs" id="dayTabs" role="tablist" aria-label="行程天數切換"></div>
+      <div id="dayContent" class="bounce-in"></div>
+    </section>
+
+    <!-- Attractions Guide (行程介紹) -->
+    <section id="spots" class="pb-card">
+      <h2 class="section-title"><span class="title-pill bg-coral">📸 行程介紹（全部景點＋小站）</span></h2>
+      <p style="font-size:0.92rem; margin-bottom:12px;">收錄本次 6 天 5 夜造訪的所有景點與「大於 30 分鐘車程」穿插的公路休息站小點，包含開放時間與門票參考。</p>
+      <div class="filter-row" id="spotFilters">
+        <button type="button" class="filter-btn active" data-filter="all">全部景點 (16)</button>
+        <button type="button" class="filter-btn" data-filter="must">⭐ 必去重點 (7)</button>
+        <button type="button" class="filter-btn" data-filter="stop">☕ 順遊／休息站 (4)</button>
+        <button type="button" class="filter-btn" data-filter="other">🌴 悠閒／購物 (5)</button>
+      </div>
+      <div class="spots-grid" id="spotsGrid"></div>
+    </section>
+
+    <!-- Accommodation & Budget -->
+    <section id="stay-budget" class="pb-card">
+      <h2 class="section-title"><span class="title-pill bg-green">🏨 住宿資訊（床寬 ≥150cm）與預算明細</span></h2>
+      <div class="two-col" style="margin-bottom:20px;">
+        <article class="hotel-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <strong>Day 1–3｜北谷美國村</strong>
+            <span class="bed-badge">🛏️ 雙床寬 150cm × 2</span>
+          </div>
+          <h3 style="font-size:1.12rem;">沖繩坎帕納船舶飯店<br><span style="font-size:0.86rem;">Vessel Hotel Campana Okinawa</span></h3>
+          <ul style="padding-left:18px; font-size:0.88rem;">
+            <li><strong>新舊與清潔</strong>：評價 4.5/5 乾淨度高，海景房型舒適不老舊。</li>
+            <li><strong>房型建議</strong>：訂 <strong>2 間 Comfort Twin / Deluxe Ocean View Twin</strong>，每人睡一張 150cm 寬床最舒適。</li>
+            <li><strong>停車</strong>：<strong>免費停車</strong>（243 個車位免預約，Voxy/Noah 好停）。</li>
+            <li><strong>3 晚估價</strong>：2 房約 ¥148,500（<strong>約 NT$7,611 / 人</strong>）。</li>
+          </ul>
+          <a href="https://www.vessel-hotel.jp/campana/okinawa/room/" target="_blank" rel="noopener noreferrer" style="font-size:0.85rem;">查看官方房型規格 ↗</a>
+        </article>
+
+        <article class="hotel-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <strong>Day 4–5｜那霸新都心</strong>
+            <span class="bed-badge">🛏️ 大床寬 168cm × 203cm</span>
+          </div>
+          <h3 style="font-size:1.12rem;">大和魯內飯店那霸新都心 PREMIER<br><span style="font-size:0.86rem;">Daiwa Roynet Hotel Naha Omoromachi PREMIER</span></h3>
+          <ul style="padding-left:18px; font-size:0.88rem;">
+            <li><strong>新舊與清潔</strong>：<strong>2023 年 10 月全新開幕</strong>，設施極新、乾濕分離衛浴。</li>
+            <li><strong>房型建議</strong>：訂 <strong>2 間 Superior Double</strong>（25.44㎡，168cm 寬床；注意雙床房僅 110–120cm 勿選錯）。</li>
+            <li><strong>停車</strong>：¥1,100 / 晚；Voxy/Noah 建議停合作 <strong>24 小時 Times24 平面場</strong>免受機械車位高度限制。</li>
+            <li><strong>2 晚估價</strong>：2 房約 ¥63,900（<strong>約 NT$3,275 / 人</strong>）。</li>
+          </ul>
+          <a href="https://www.daiwaroynet.jp/omoromachi-premier/room/" target="_blank" rel="noopener noreferrer" style="font-size:0.85rem;">查看官方房型規格 ↗</a>
+        </article>
+      </div>
+
+      <p style="font-size:0.86rem; background-color:var(--bg-soft); border:2px solid var(--ink); border-radius:12px; padding:10px 12px; margin-bottom:18px;">
+        💡 <strong>那霸替代方案</strong>：若想住國際通旁，可選 2021 年開幕的 <a href="https://hewitt-resort.com/naha/room/standard-double/" target="_blank" rel="noopener noreferrer">那霸休伊特度假飯店 Hewitt Resort Naha</a>（2 間 Standard Double 160cm 床，常含早餐），5 晚總預算約 <strong>NT$29,645 / 人</strong>，同樣在 3 萬以下。
+      </p>
+
+      <!-- Budget Table -->
+      <div class="budget-controls">
+        <h3 style="font-size:1.15rem;">💰 總預算明細（匯率 1 JPY = 0.205 TWD，不含伴手禮）</h3>
+        <div class="budget-toggle" role="group" aria-label="預算顯示切換">
+          <button type="button" id="btnPerPerson" class="active">每人費用</button>
+          <button type="button" id="btnTotal4">4 人總計</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>項目</th>
+              <th>計算說明</th>
+              <th>日圓參考</th>
+              <th>台幣金額</th>
+            </tr>
+          </thead>
+          <tbody id="budgetBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Checklists -->
+    <section id="checklists" class="pb-card">
+      <h2 class="section-title"><span class="title-pill bg-yellow">✅ 可打勾行前與行李清單</span></h2>
+      <div class="checklist-tabs" id="clTabs" role="tablist">
+        <button type="button" class="cl-tab active" data-cl="todo">📝 待辦預約清單</button>
+        <button type="button" class="cl-tab" data-cl="pre">🛫 出發前檢查</button>
+        <button type="button" class="cl-tab" data-cl="pack">🧳 行李打包清單</button>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.88rem; margin-bottom:6px;">
+        <span id="clProgressText">已完成 0 / 0 項</span>
+        <button type="button" id="clResetBtn" style="border:2px solid var(--ink); border-radius:999px; padding:2px 10px; background:var(--bg-soft); font-size:0.8rem;">重置打勾</button>
+      </div>
+      <div class="progress-bar-outer"><div class="progress-bar-inner" id="clProgressBar" style="width:0%"></div></div>
+      <ul class="cl-list" id="clList"></ul>
+      <form class="cl-add-row" id="clAddForm">
+        <input type="text" id="clNewInput" placeholder="新增自訂項目（例如：幫爸爸帶太陽眼鏡）" />
+        <button type="submit">＋ 新增</button>
+      </form>
+    </section>
+
+    <footer class="footer-note">
+      🌺 沖繩 6 天 5 夜家族自駕行程手冊｜營業與票價資訊整理自官網公告（2026/12 查核），出發前請再確認 2027 年夏季最新休館公告。
+    </footer>
+  </main>
+
+  <script>
+    // --- DATA ---
+    const ITINERARY = [
+      {
+        day: 1,
+        dateLabel: "6/24 (四)",
+        title: "抵達沖繩・北谷美國村海濱散步",
+        base: "北谷｜沖繩坎帕納船舶飯店",
+        driveSummary: "機場 → 北谷約 59 分鐘 (18.4 km)",
+        events: [
+          { time: "13:30–15:55", type: "flight", typeLabel: "✈️ 飛機", title: "桃園機場 TPE → 那霸機場 OKA", desc: "搭乘 AirAsia 直飛班機，抵達後領取行李並前往租車接駁區。", must: false, hours: "準時起降" },
+          { time: "16:40–17:40", type: "drive", typeLabel: "🚐 取車", title: "領取 Toyota Voxy / Noah 休旅車", desc: "檢查車況、設定中文導航與 ETC 卡，放好 4 人行李後沿國道 58 號北上。", must: false, hours: "約 59 分鐘車程至北谷" },
+          { time: "18:30–21:00", type: "must", typeLabel: "🚶 步行", title: "美國村 Depot Island 海濱日落與晚餐", desc: "6 月下旬日落約 19:25！彩色異國建築超好拍，逛 Depot Island 並在海邊餐廳享用沖繩初晚餐。", must: true, hours: "Depot Island 10:00–21:00（餐廳至 22:00）" },
+          { time: "21:15", type: "walk", typeLabel: "🏨 入住", title: "沖繩坎帕納船舶飯店 Check-in", desc: "美國村旁免費停車，兩間 150cm×2 寬大雙床房好好休息。", must: false, hours: "24 小時櫃檯" }
+        ]
+      },
+      {
+        day: 2,
+        dateLabel: "6/25 (五)",
+        title: "西海岸跳點・萬座毛、美麗海水族館與福木林道",
+        base: "北谷｜沖繩坎帕納船舶飯店",
+        driveSummary: "北谷 → 恩納 → 本部 (中途含2個休息站)",
+        events: [
+          { time: "09:30–10:00", type: "drive", typeLabel: "🚐 自駕", title: "北谷出發沿國道 58 號北上", desc: "車程約 47–50 分鐘往萬座毛，中途先停恩納休息站。", must: false, hours: "國道 58 號海景線" },
+          { time: "10:00–10:35", type: "stop", typeLabel: "☕ 中途小站", title: "おんなの駅 なかゆくい市場（恩納之驛）", desc: "【>30分車程穿插點】開約 25–30 分抵達！買沖繩黑糖開口笑、水果刨冰或飯糰在車上當點心。", must: false, hours: "10:00–19:00（免費停車 133 格）" },
+          { time: "10:50–11:40", type: "must", typeLabel: "🚐 自駕", title: "萬座毛（象鼻岩海岸）", desc: "欣賞萬人可坐的珊瑚礁大草原與象鼻斷崖，步道平緩好走，適合全家合照。", must: true, hours: "08:00–日落（設施至 20:00）｜門票 ¥100" },
+          { time: "12:15–13:00", type: "stop", typeLabel: "☕ 中途小站", title: "道の駅許田（許田休息站）午餐＋買優惠票", desc: "【>30分車程穿插點】從萬座毛開約 35 分！享用沖繩麵、天婦羅午餐，並順便購買水族館優惠門票。", must: false, hours: "08:30–19:00（美食區 10:00–18:00）" },
+          { time: "13:40–17:00", type: "must", typeLabel: "🚐 自駕", title: "沖繩美麗海水族館", desc: "黑潮之海巨大水槽看鯨鯊與鬼蝠魟，戶外海豚劇場「オキちゃん劇場」最後入場/戶外區至 17:30。", must: true, hours: "08:30–18:30（最後入館 17:30）｜門票 ¥2,180" },
+          { time: "17:10–18:10", type: "walk", typeLabel: "🚶 步行", title: "備瀨福木林道・翡翠海灘散步", desc: "水族館開車 5 分鐘即達，在百年綠蔭老樹隧道避暑散步，走到盡頭看海。", must: false, hours: "全天開放（免費 / 停車免費或 ¥300）" },
+          { time: "18:15–19:30", type: "highway", typeLabel: "🛣️ 高速公路", title: "許田 IC → 沖繩南 IC 返回北谷晚餐", desc: "走沖繩自動車道約 1 小時快速回飯店，避開下班海岸塞車。", must: false, hours: "ETC ¥730 / 現金 ¥1,130" }
+        ]
+      },
+      {
+        day: 3,
+        dateLabel: "6/26 (六)",
+        title: "跨海藍寶石・古宇利大橋、海洋塔與鳳梨園",
+        base: "北谷｜沖繩坎帕納船舶飯店",
+        driveSummary: "北谷 ↔ 古宇利島 (單程約 1h28m 含許田休息)",
+        events: [
+          { time: "09:00–10:15", type: "highway", typeLabel: "🛣️ 高速公路", title: "北谷 → 許田休息站小憩 → 古宇利大橋", desc: "【>30分車程穿插點】上沖繩自動車道到許田站上洗手間買咖啡，再橫越絕美古宇利大橋。", must: false, hours: "許田站 08:30 開門" },
+          { time: "10:20–12:00", type: "must", typeLabel: "🚐 自駕", title: "古宇利海洋塔＋心形岩沙灘", desc: "搭自動駕駛遊園車上塔俯瞰翡翠綠大海，再到島北端 Tinu 海灘看心形礁岩。", must: true, hours: "10:00–18:00（最後入園 17:30）｜門票 ¥1,000" },
+          { time: "12:15–13:30", type: "drive", typeLabel: "🚐 自駕", title: "古宇利島海景蝦蝦飯／島上午餐", desc: "品嚐現烤蒜蓉蝦餐盒或海膽蓋飯，吹海風放空。", must: false, hours: "各餐廳多為 11:00–17:00" },
+          { time: "14:00–15:30", type: "drive", typeLabel: "🚐 自駕", title: "名護鳳梨園", desc: "搭可愛鳳梨造型自動遊園車穿梭熱帶雨林，室內免曬太陽還有鳳梨甜點試吃。", must: false, hours: "10:00–18:00" },
+          { time: "16:30–19:30", type: "walk", typeLabel: "🏖️ 放空", title: "回北谷日落海灘／飯店泳池悠閒時光", desc: "週六不排太滿，提早回北谷逛街或享受飯店海景與大浴場。", must: false, hours: "19:25 日落" }
+        ]
+      },
+      {
+        day: 4,
+        dateLabel: "6/27 (日)",
+        title: "嘉手納展望台・首里城正殿與那霸國際通",
+        base: "那霸｜大和魯內新都心 PREMIER",
+        driveSummary: "北谷 → 嘉手納 → 首里城 → 那霸 (約 1h)",
+        events: [
+          { time: "09:30–10:00", type: "drive", typeLabel: "🚐 自駕", title: "北谷退房，出發前往嘉手納", desc: "向北開約 15 分鐘先看美軍基地全景，再一路往南回那霸。", must: false, hours: "短程移動" },
+          { time: "10:00–10:50", type: "stop", typeLabel: "☕ 中途小站", title: "道の駅かでな（嘉手納休息站）", desc: "【>30分車程穿插點】4F 免費展望台俯瞰嘉手納空軍基地跑道，推薦買現炸紅芋球！", must: false, hours: "4F 展望台 08:30–22:00 / 商店 09:00–19:00" },
+          { time: "11:40–13:30", type: "drive", typeLabel: "🍜 午餐", title: "那霸新都心／首里周邊午餐", desc: "推薦首里そば（首里沖繩麵）或新都心商場用餐，避開正午酷熱。", must: false, hours: "11:30–14:30" },
+          { time: "14:00–16:30", type: "must", typeLabel: "🚐 自駕", title: "首里城公園（2026/11 重開正殿！）", desc: "重點！2026年11月正殿重新開放，進入正殿需於 2027/04/01 線上預約時段票。", must: true, hours: "收費區 08:30–19:00｜門票 ¥1,000｜P1/P2 停車上限 ¥1,000" },
+          { time: "17:00–18:00", type: "drive", typeLabel: "🏨 入住", title: "大和魯內那霸新都心 PREMIER Check-in", desc: "2023 年新飯店！高頂 Voxy/Noah 停合作 24h Times24 平面場。", must: false, hours: "168cm 寬大床超好睡" },
+          { time: "18:15–21:00", type: "walk", typeLabel: "🚶 步行/單軌", title: "國際通夜市散步＆晚餐", desc: "⚠️ 週日 12:00–18:00 國際通為步行者天國禁車，18:00 後恢復通行或搭單軌前往；牧志市場本日公休。", must: false, hours: "多數店家至 22:00" }
+        ]
+      },
+      {
+        day: 5,
+        dateLabel: "6/28 (一)",
+        title: "玉泉洞鐘乳石・糸滿海鮮、瀨長島與牧志市場",
+        base: "那霸｜大和魯內新都心 PREMIER",
+        driveSummary: "那霸 → 南城市 → 糸滿 → 瀨長島 → 那霸",
+        events: [
+          { time: "09:15–10:00", type: "drive", typeLabel: "🚐 自駕", title: "那霸出發前往沖繩世界", desc: "車程約 44 分鐘（15 km）往南部南城市。", must: false, hours: "早出避車潮" },
+          { time: "10:00–13:00", type: "must", typeLabel: "🚐 自駕", title: "沖繩世界文化王國・玉泉洞", desc: "先看 10:30 超級太鼓舞（或 12:30 場），再進涼爽的 30 萬年鐘乳石洞「玉泉洞」探險！", must: true, hours: "09:00–17:30（最後入園 16:00）｜門票 ¥2,000" },
+          { time: "13:30–14:45", type: "stop", typeLabel: "☕ 中途小站", title: "道の駅いとまん（糸滿魚市場）午餐", desc: "【>30分車程穿插點】開約 25 分抵達！現挑現吃超平價生魚片、烤扇貝與海鮮蓋飯。", must: false, hours: "魚市場 09:00–18:00（免費停車 402 格）" },
+          { time: "15:15–17:45", type: "must", typeLabel: "🚐 自駕", title: "瀨長島 Umikaji Terrace", desc: "純白希臘風海景階梯聚落，吃幸福鬆餅、喝果汁，近距離看那霸機場飛機起降。", must: true, hours: "10:00–21:00（餐飲至 21:00）｜免費停車" },
+          { time: "18:15–20:30", type: "walk", typeLabel: "🐟 市場美食", title: "第一牧志公設市場＋國際通最後採買", desc: "週一有開！1 樓買夜光貝、龍蝦或海葡萄，2 樓代客料理（最後點餐 19:45）。", must: false, hours: "08:00–22:00（2F 代客料理 L.O. 19:45）" }
+        ]
+      },
+      {
+        day: 6,
+        dateLabel: "6/29 (二)",
+        title: "豐崎購物放空・優雅還車賦歸",
+        base: "返程｜OKA 16:55 → TPE 17:30",
+        driveSummary: "那霸 → 豐崎 Outlet (15分) → 機場 (15分)",
+        events: [
+          { time: "09:30–10:00", type: "drive", typeLabel: "🚐 自駕", title: "退房出發前往豐崎區", desc: "距離機場僅 15 分鐘車程，完全不趕路。", must: false, hours: "車程約 15–20 分" },
+          { time: "10:00–13:30", type: "walk", typeLabel: "🛍️ 購物/水族", title: "Ashibinaa Outlet ＆ iias 沖繩豐崎", desc: "最後血拼、吃午餐！若想看可愛動物或企鵝，可順逛 iias 內的 DMM Kariyushi 水族館（自費）。", must: false, hours: "Ashibinaa 10:00–20:00 / iias 10:00–21:00" },
+          { time: "13:45–14:30", type: "drive", typeLabel: "⛽ 加油還車", title: "加滿 Regular 汽油並歸還 Voxy/Noah", desc: "保留最後一次加油收據給租車店員確認，搭免費接駁車前往那霸機場。", must: false, hours: "預留 2.5 小時緩衝" },
+          { time: "16:55–17:30", type: "flight", typeLabel: "✈️ 飛機", title: "那霸機場 OKA → 桃園機場 TPE", desc: "帶著滿滿沖繩海風與回憶平安回家！", must: false, hours: "14:55 開櫃報到" }
+        ]
+      }
+    ];
+
+    const SPOTS = [
+      {
+        name: "美國村 Depot Island",
+        day: "Day 1",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://static.gltjp.com/glt/data/directory/15000/14284/20230211_182516_08cea12f_w1920.webp",
+        desc: "充滿美式海港風情的彩色建築聚落，沿著海濱木棧道散步看 6 月下旬 19:25 的橘紅夕陽，餐廳選擇超豐富。",
+        hours: "10:00–21:00（餐廳多至 22:00）",
+        fee: "免費入場"
+      },
+      {
+        name: "萬座毛",
+        day: "Day 2",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Onna_Okinawa_Japan_Cape-Manzamo-01.jpg/1280px-Onna_Okinawa_Japan_Cape-Manzamo-01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+        desc: "沖繩最經典的象鼻珊瑚礁斷崖！步道平坦好推好走，新蓋好的旅客中心有冷氣與海景咖啡座。",
+        hours: "08:00–日落（設施至 20:00）",
+        fee: "¥100 / 人（免費停車）"
+      },
+      {
+        name: "沖繩美麗海水族館",
+        day: "Day 2",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://asset.japan.travel/image/upload/v1648108505/okinawa/H_00376_001.jpg",
+        desc: "世界級「黑潮之海」大水槽，近距離仰望巨大鯨鯊與鬼蝠魟悠游，戶外還能免費看海豚劇場表演。",
+        hours: "08:30–18:30（最後入館 17:30）",
+        fee: "成人 ¥2,180（免費停車）"
+      },
+      {
+        name: "備瀨福木林道",
+        day: "Day 2",
+        category: "other",
+        catLabel: "🌴 悠閒",
+        img: "https://www.oki-islandguide.com/wp-content/uploads/2014/03/3604.jpg",
+        desc: "水族館旁由上千棵百年福木交織成的綠色防風林隧道，樹蔭涼爽靜謐，走到底就是透明果凍海。",
+        hours: "全天開放",
+        fee: "免費（停車免費或 ¥300）"
+      },
+      {
+        name: "古宇利大橋＆海洋塔",
+        day: "Day 3",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://visitokinawajapan.com/wp-content/themes/visit-okinawa_multi-language/lang/en/assets/img/destinations/okinawa-main-island/northern-okinawa-main-island/kouri-island/de33_01_kouri-island-kouri-bridge.webp",
+        desc: "筆直跨過寶石藍大海的跨海大橋，登上古宇利海洋塔還能坐無人駕駛遊園車賞 360 度海景與貝殼展。",
+        hours: "10:00–18:00（最後入園 17:30）",
+        fee: "成人 ¥1,000（免費停車）"
+      },
+      {
+        name: "名護鳳梨園",
+        day: "Day 3",
+        category: "other",
+        catLabel: "🌴 悠閒",
+        img: "https://www.japan-guide.com/g18/7112_top.jpg",
+        desc: "搭可愛鳳梨造型自動小車穿梭亞熱帶雨林，不用走得滿頭大汗，還有現打鳳梨汁與限定甜點可吃。",
+        hours: "10:00–18:00",
+        fee: "視套票或單購約 ¥1,200"
+      },
+      {
+        name: "首里城公園（正殿新開放）",
+        day: "Day 4",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://upload.wikimedia.org/wikipedia/commons/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        desc: "琉球王國象徵！正殿於 2026/11 重建開放參觀，記得 2027/04/01 上網預約 30 分鐘時段票。",
+        hours: "收費區 08:30–19:00（免費區至 19:30）",
+        fee: "成人 ¥1,000 / 停車上限 ¥1,000"
+      },
+      {
+        name: "那霸國際通",
+        day: "Day 4",
+        category: "other",
+        catLabel: "🛍️ 逛街",
+        img: "https://www.japan-guide.com/g20/7114_01.jpg",
+        desc: "沖繩最熱鬧的 1.6 公里商店街，石垣牛燒肉、雪鹽冰淇淋、藥妝與伴手禮一次買齊。",
+        hours: "多數店家 10:00–22:00",
+        fee: "免費（週日 12–18 點禁車）"
+      },
+      {
+        name: "沖繩世界・玉泉洞",
+        day: "Day 5",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://www.japan-guide.com/g18/7106_02.jpg",
+        desc: "日本最大規模鐘乳石洞之一，洞內終年涼爽；搭配震撼的「超級太鼓舞」表演，老少咸宜。",
+        hours: "09:00–17:30（太鼓舞 10:30/12:30/14:30）",
+        fee: "成人 ¥2,000"
+      },
+      {
+        name: "瀨長島 Umikaji Terrace",
+        day: "Day 5",
+        category: "must",
+        catLabel: "⭐ 必去",
+        img: "https://gojapan.com.tw/wp-content/uploads/2026/08/senagajima-umikaji-terrace-official-aerial.jpg.webp",
+        desc: "被稱為沖繩小希臘的純白階梯聚落，邊吃鬆餅邊看夕陽與那霸機場飛機低空呼嘯而過。",
+        hours: "10:00–21:00（餐飲 L.O. 20:30）",
+        fee: "免費入場＆免費停車"
+      },
+      {
+        name: "第一牧志公設市場",
+        day: "Day 5",
+        category: "other",
+        catLabel: "🐟 美食",
+        img: "https://img.activityjapan.com/wi/makishi-public-market_thumb.jpg?202603190714&cf_origin",
+        desc: "那霸人的廚房！1 樓挑選新鮮夜光貝、龍蝦或生魚片，直接拿到 2 樓請師傅現煮，週一確定營業。",
+        hours: "08:00–22:00（第 4 個週日公休）",
+        fee: "免費入場（2F 代客料理 L.O. 19:45）"
+      },
+      {
+        name: "Ashibinaa Outlet ＆ iias 豐崎",
+        day: "Day 6",
+        category: "other",
+        catLabel: "🛍️ 購物",
+        img: "https://img.letsgojp.com/2025/12/main-1200x799-1765282094.webp",
+        desc: "離機場只要 15 分鐘！搭機前最後補貨採購、吃美食街，隔壁 iias 還有 DMM 水族館可選逛。",
+        hours: "Outlet 10:00–20:00 / iias 至 21:00",
+        fee: "免費入場（DMM 水族館另購票）"
+      },
+      {
+        name: "おんなの駅（恩納之驛）",
+        day: "Day 2 小站",
+        category: "stop",
+        catLabel: "☕ 休息站",
+        img: "https://www.huihuifun.com/wp-content/uploads/2020/02/00017_01_okinawa-onna-no-eki-nakayukui-market-cover-photo.jpg",
+        desc: "北谷→萬座毛中途小停靠！必吃現炸黑糖開口笑、三矢本舖與季節芒果刨冰。",
+        hours: "10:00–19:00",
+        fee: "免費停車 133 格"
+      },
+      {
+        name: "道の駅許田（許田休息站）",
+        day: "Day 2/3 小站",
+        category: "stop",
+        catLabel: "☕ 休息站",
+        img: "https://static.gltjp.com/glt/data/directory/14000/13729/20220928_175216_1c4a461e_w1920.webp",
+        desc: "沖繩人氣第一的公路休息站！位於高速公路終點，可買水族館優惠門票、現炸天婦羅與牛排便當。",
+        hours: "08:30–19:00（美食 10:00–18:00）",
+        fee: "免費停車 140 格"
+      },
+      {
+        name: "道の駅かでな（嘉手納休息站）",
+        day: "Day 4 小站",
+        category: "stop",
+        catLabel: "☕ 休息站",
+        img: "https://tw.gogo-tour.com/info/wp-content/uploads/2026/06/michi-no-eki-kadena_02.jpg",
+        desc: "北谷→那霸中途停靠！4 樓展望台可看戰鬥機起降，1 樓有超好吃紅芋球與當地特產。",
+        hours: "展望台 08:30–22:00 / 商店 09:00–19:00",
+        fee: "免費入場＆免費停車"
+      },
+      {
+        name: "道の駅いとまん（糸滿魚市場）",
+        day: "Day 5 小站",
+        category: "stop",
+        catLabel: "☕ 休息站",
+        img: "https://static.gltjp.com/glt/data/directory/18000/17431/20250824_153531_10fa388c_w1920.webp",
+        desc: "玉泉洞→瀨長島中途午餐點！海鮮直賣中心與農產市場超好逛，現買現吃海膽焗龍蝦。",
+        hours: "魚市場 09:00–18:00",
+        fee: "免費停車 402 格"
+      }
+    ];
+
+    const BUDGET_ROWS = [
+      { item: "✈️ AirAsia 來回機票", note: "含託運行李＋選位（NT$8,473.75/人）", jpyPer: 41335, twdPer: 8474, jpyAll: 165341, twdAll: 33895 },
+      { item: "🚐 Toyota Voxy/Noah 租車", note: "6 天 5 夜寬敞 7–8 人座 MPV", jpyPer: 18293, twdPer: 3750, jpyAll: 73171, twdAll: 15000 },
+      { item: "🏨 Day 1–3 北谷住宿", note: "坎帕納船舶飯店 2 房（150cm×2 雙床）× 3 晚", jpyPer: 37125, twdPer: 7611, jpyAll: 148500, twdAll: 30443 },
+      { item: "🏨 Day 4–5 那霸住宿", note: "大和魯內 PREMIER 2 房（168cm 大床）× 2 晚", jpyPer: 15975, twdPer: 3275, jpyAll: 63900, twdAll: 13100 },
+      { item: "⛽ 油資估計", note: "約 300 km ÷ 12 km/L × 179 JPY/L", jpyPer: 1119, twdPer: 229, jpyAll: 4475, twdAll: 917 },
+      { item: "🛣️ 高速公路過路費", note: "沖繩南 ↔ 許田 IC 來回兩趟中位數", jpyPer: 875, twdPer: 179, jpyAll: 3500, twdAll: 718 },
+      { item: "🅿️ 停車費總計", note: "那霸飯店 2 晚 + 首里城 + 市區計時", jpyPer: 1125, twdPer: 231, jpyAll: 4500, twdAll: 923 },
+      { item: "🎟️ 景點門票（全包）", note: "水族館+古宇利塔+萬座毛+首里城+玉泉洞", jpyPer: 6280, twdPer: 1287, jpyAll: 25120, twdAll: 5150 },
+      { item: "🍜 餐飲美食（不含伴手禮）", note: "每日約 ¥3,500 / 人 × 5.5 天", jpyPer: 19250, twdPer: 3946, jpyAll: 77000, twdAll: 15785 }
+    ];
+
+    const DEFAULT_CHECKLISTS = {
+      todo: [
+        { id: "t1", text: "預訂 AirAsia 機票並確認 4 人護照拼音與選位行李", done: true },
+        { id: "t2", text: "預訂 Toyota Voxy / Noah 休旅車＋加選 ETC 卡", done: false },
+        { id: "t3", text: "訂房：北谷坎帕納 2 房 (150cm×2) ＋ 大和魯內新都心 2 房 (168cm)", done: false },
+        { id: "t4", text: "【重要】2027/04/01 12:00 台灣時間搶訂「首里城正殿」6/27 時段票", done: false },
+        { id: "t5", text: "出發前 1 個月前往監理站辦理駕駛「台灣駕照日文譯本」", done: false },
+        { id: "t6", text: "投保 4 人旅平險＋不便險，並設定 Visit Japan Web", done: false }
+      ],
+      pre: [
+        { id: "p1", text: "確認 4 本護照效期皆超過 6 個月以上", done: false },
+        { id: "p2", text: "台灣駕照正本 ＋ 日文譯本正本（缺一不可租車！）", done: false },
+        { id: "p3", text: "購買日本 eSIM / SIM 卡或開通漫遊", done: false },
+        { id: "p4", text: "兌換日圓現金（約 ¥50,000 供市場、休息站與投幣停車使用）", done: false },
+        { id: "p5", text: "下載離線 Google Maps 與確認飯店/租車預約確認信", done: false },
+        { id: "p6", text: "手機確認海外刷卡（雙幣卡 / 高回饋信用卡）已開通", done: false }
+      ],
+      pack: [
+        { id: "k1", text: "輕便透氣夏裝 6 套（6 月底沖繩約 30°C＋高濕度）", done: false },
+        { id: "k2", text: "抗 UV 防曬乳、太陽眼鏡、遮陽帽、輕便折疊晴雨傘", done: false },
+        { id: "k3", text: "好穿脫涼鞋／拖鞋（海灘散步用）＋ 好走運動鞋", done: false },
+        { id: "k4", text: "薄長袖外套（水族館、玉泉洞及車內冷氣房保暖）", done: false },
+        { id: "k5", text: "車用手機架＆車充線（方便導航不沒電）", done: false },
+        { id: "k6", text: "行動電源（記得放隨身行李上飛機！）與萬用轉接頭", done: false },
+        { id: "k7", text: "個人常備藥、暈車藥、防蚊液與保濕蘆薈膠", done: false }
+      ]
+    };
+
+    // --- STATE & STORAGE ---
+    let activeDay = 1;
+    let activeSpotFilter = "all";
+    let budgetMode = "per";
+    let activeClTab = "todo";
+    let clState = loadChecklists();
+
+    function loadChecklists() {
+      try {
+        const raw = localStorage.getItem("okinawa_2027_checklists");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.todo && parsed.pre && parsed.pack) return parsed;
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_CHECKLISTS));
+    }
+
+    function saveChecklists() {
+      try {
+        localStorage.setItem("okinawa_2027_checklists", JSON.stringify(clState));
+      } catch (e) {}
+    }
+
+    // --- COUNTDOWN ---
+    function updateCountdown() {
+      const target = new Date("2027-06-24T13:30:00+08:00").getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      document.getElementById("cdDays").textContent = String(d);
+      document.getElementById("cdHours").textContent = String(h).padStart(2, "0");
+      document.getElementById("cdMins").textContent = String(m).padStart(2, "0");
+      document.getElementById("cdSecs").textContent = String(s).padStart(2, "0");
+    }
+
+    // --- MOTION TOGGLE ---
+    const motionBtn = document.getElementById("motionToggle");
+    motionBtn.addEventListener("click", () => {
+      const reduced = document.body.classList.toggle("reduce-motion");
+      motionBtn.setAttribute("aria-pressed", String(reduced));
+      motionBtn.textContent = reduced ? "動態：已減少" : "動態：開啟";
+    });
+
+    // --- ITINERARY RENDER ---
+    function renderDayTabs() {
+      const wrap = document.getElementById("dayTabs");
+      wrap.innerHTML = ITINERARY.map(d => `
+        <button type="button" role="tab" aria-selected="${d.day === activeDay}" class="day-tab ${d.day === activeDay ? "active" : ""}" data-day="${d.day}">
+          <span class="d-num">Day ${d.day}</span>
+          <span class="d-date">${d.dateLabel}</span>
+        </button>
+      `).join("");
+    }
+
+    function renderDayContent(animate) {
+      const data = ITINERARY.find(d => d.day === activeDay);
+      const box = document.getElementById("dayContent");
+      if (animate && !document.body.classList.contains("reduce-motion")) {
+        box.classList.remove("bounce-in");
+        void box.offsetWidth;
+        box.classList.add("bounce-in");
+      }
+
+      const typeClassMap = {
+        flight: "tag-flight",
+        drive: "tag-drive",
+        highway: "tag-highway",
+        walk: "tag-walk",
+        must: "tag-must",
+        stop: "tag-stop"
+      };
+
+      box.innerHTML = `
+        <div class="day-summary-bar">
+          <div>
+            <strong style="font-size:1.1rem;">Day ${data.day}｜${data.title}</strong>
+            <div style="font-size:0.86rem;">🏨 ${data.base}</div>
+          </div>
+          <span class="badge bg-paper">🚗 ${data.driveSummary}</span>
+        </div>
+        <div class="timeline">
+          ${data.events.map(ev => {
+            const itemClass = ev.must ? "must-go" : (ev.type === "stop" ? "pitstop" : "");
+            const tagClass = typeClassMap[ev.type] || "tag-drive";
+            return `
+              <div class="tl-item ${itemClass}">
+                <div class="tl-head">
+                  <span class="tl-time">${ev.time}</span>
+                  <span class="tag ${tagClass}">${ev.typeLabel}</span>
+                  ${ev.must ? '<span class="tag tag-must">⭐ 必去</span>' : ""}
+                </div>
+                <div class="tl-title"><strong>${ev.title}</strong></div>
+                <p style="font-size:0.9rem;">${ev.desc}</p>
+                <div class="tl-meta">🕒 ${ev.hours}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    document.getElementById("dayTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".day-tab");
+      if (!btn) return;
+      const nextDay = Number(btn.dataset.day);
+      if (nextDay !== activeDay) {
+        activeDay = nextDay;
+        renderDayTabs();
+        renderDayContent(true);
+      }
+    });
+
+    // --- SPOTS RENDER (行程介紹) ---
+    function renderSpots() {
+      const grid = document.getElementById("spotsGrid");
+      const filtered = activeSpotFilter === "all" ? SPOTS : SPOTS.filter(s => s.category === activeSpotFilter);
+      const fallbackSvg = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#A8D3E6"/><circle cx="260" cy="45" r="22" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/><path d="M0 135 Q80 115 160 135 T320 135 L320 180 L0 180 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/><text x="160" y="96" text-anchor="middle" font-size="16" fill="#3E3A39">🌺 沖繩風景</text></svg>'
+      );
+
+      grid.innerHTML = filtered.map(s => `
+        <article class="spot-card">
+          <div class="spot-img-wrap">
+            <img src="${s.img}" alt="${s.name}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSvg}';" />
+            <span class="spot-day-badge">${s.day}</span>
+          </div>
+          <div class="spot-body">
+            <div class="spot-name">
+              <strong>${s.name}</strong>
+              <span class="tag ${s.category === 'must' ? 'tag-must' : (s.category === 'stop' ? 'tag-stop' : 'tag-drive')}">${s.catLabel}</span>
+            </div>
+            <p class="spot-desc">${s.desc}</p>
+            <div class="spot-info">
+              <div>🕒 ${s.hours}</div>
+              <div>🎫 ${s.fee}</div>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.getElementById("spotFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      activeSpotFilter = btn.dataset.filter;
+      document.querySelectorAll("#spotFilters .filter-btn").forEach(b => b.classList.toggle("active", b === btn));
+      renderSpots();
+    });
+
+    // --- BUDGET TABLE ---
+    function renderBudget() {
+      const tbody = document.getElementById("budgetBody");
+      const isPer = budgetMode === "per";
+      let sumJpy = 0;
+      let sumTwd = 0;
+      const rowsHtml = BUDGET_ROWS.map(r => {
+        const jpy = isPer ? r.jpyPer : r.jpyAll;
+        const twd = isPer ? r.twdPer : r.twdAll;
+        sumJpy += jpy;
+        sumTwd += twd;
+        return `
+          <tr>
+            <td><strong>${r.item}</strong></td>
+            <td>${r.note}</td>
+            <td>¥${jpy.toLocaleString()}</td>
+            <td><strong>NT$${twd.toLocaleString()}</strong></td>
+          </tr>
+        `;
+      }).join("");
+
+      const totalRow = `
+        <tr>
+          <td><strong>✅ 總計（${isPer ? "每人" : "4 人合計"}）</strong></td>
+          <td>${isPer ? "低於 NT$30,000 預算上限（省 NT$1,018）" : "4 人家族總花費（不含伴手禮）"}</td>
+          <td><strong>¥${sumJpy.toLocaleString()}</strong></td>
+          <td><strong>NT$${sumTwd.toLocaleString()}</strong></td>
+        </tr>
+      `;
+      tbody.innerHTML = rowsHtml + totalRow;
+    }
+
+    document.getElementById("btnPerPerson").addEventListener("click", () => {
+      budgetMode = "per";
+      document.getElementById("btnPerPerson").classList.add("active");
+      document.getElementById("btnTotal4").classList.remove("active");
+      renderBudget();
+    });
+
+    document.getElementById("btnTotal4").addEventListener("click", () => {
+      budgetMode = "all";
+      document.getElementById("btnTotal4").classList.add("active");
+      document.getElementById("btnPerPerson").classList.remove("active");
+      renderBudget();
+    });
+
+    // --- CHECKLISTS ---
+    function renderChecklist() {
+      const list = clState[activeClTab] || [];
+      const doneCount = list.filter(i => i.done).length;
+      const pct = list.length ? Math.round((doneCount / list.length) * 100) : 0;
+      document.getElementById("clProgressText").textContent = `已完成 ${doneCount} / ${list.length} 項（${pct}%）`;
+      document.getElementById("clProgressBar").style.width = `${pct}%`;
+
+      const ul = document.getElementById("clList");
+      ul.innerHTML = list.map(item => `
+        <li class="cl-item ${item.done ? "done" : ""}" data-id="${item.id}">
+          <input type="checkbox" id="chk_${item.id}" ${item.done ? "checked" : ""} />
+          <label for="chk_${item.id}">${escapeHtml(item.text)}</label>
+          <button type="button" class="cl-del" aria-label="刪除項目">刪除</button>
+        </li>
+      `).join("");
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+
+    document.getElementById("clTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".cl-tab");
+      if (!btn) return;
+      activeClTab = btn.dataset.cl;
+      document.querySelectorAll("#clTabs .cl-tab").forEach(b => b.classList.toggle("active", b === btn));
+      renderChecklist();
+    });
+
+    document.getElementById("clList").addEventListener("change", (e) => {
+      if (e.target.type !== "checkbox") return;
+      const li = e.target.closest(".cl-item");
+      const item = clState[activeClTab].find(i => i.id === li.dataset.id);
+      if (item) {
+        item.done = e.target.checked;
+        saveChecklists();
+        renderChecklist();
+      }
+    });
+
+    document.getElementById("clList").addEventListener("click", (e) => {
+      const del = e.target.closest(".cl-del");
+      if (!del) return;
+      const li = del.closest(".cl-item");
+      clState[activeClTab] = clState[activeClTab].filter(i => i.id !== li.dataset.id);
+      saveChecklists();
+      renderChecklist();
+    });
+
+    document.getElementById("clAddForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("clNewInput");
+      const text = input.value.trim();
+      if (!text) return;
+      clState[activeClTab].push({ id: "c_" + Date.now(), text, done: false });
+      input.value = "";
+      saveChecklists();
+      renderChecklist();
+    });
+
+    document.getElementById("clResetBtn").addEventListener("click", () => {
+      clState = JSON.parse(JSON.stringify(DEFAULT_CHECKLISTS));
+      saveChecklists();
+      renderChecklist();
+    });
+
+    // --- INIT ---
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    renderDayTabs();
+    renderDayContent(false);
+    renderSpots();
+    renderBudget();
+    renderChecklist();
+  </script>
+</body>
+</html>
